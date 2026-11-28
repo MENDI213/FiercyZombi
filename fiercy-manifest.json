@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "pack": {
+    "id": "fiercyzombi",
+    "name": "FiercyZombi",
+    "version": "1.0.0",
+    "description": "Официальная сборка FiercyZombi для Minecraft 1.21.1 на NeoForge. Зомби-апокалипсис, оружие TACZ, конфигурации, ресурспаки и шейдеры.",
+    "minecraft_version": "1.21.1",
+    "loader": "neoforge",
+    "loader_version": "21.1.268",
+    "java_major": 21,
+    "recommended_ram_gb": 8
+  },
+  "source": {
+    "owner": "MENDI213",
+    "repo": "FiercyZombi",
+    "branch": "main",
+    "revision": "ae456f085c527b43501d3202516594b84cbf49dd",
+    "release_tag": "fiercyzombi-assets"
+  },
+  "generated_at": "2026-11-28T18:00:13Z",
+  "files": [
+    {
+      "path": "mods/[1.21.1] SecurityCraft v1.10.2.1.jar",
+      "size": 5193371,
+      "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "size": 573753,
+      "sha256": "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+      "size": 84815086,
+      "sha256": "72f57a9ba621f18994a17c5882f2d7fa34d27fa3614c1073d49bd3deda61b8d8",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "size": 75804,
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "size": 584731,
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/artifacts-neoforge-13.2.5.jar",
+      "size": 1086922,
+      "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/badmobs-neoforge-1.21.1-21.1.1.jar",
+      "size": 31421,
+      "sha256": "046886dcf78abc26bb6ec3a6f209a4326cd055ee40ef696d2572656bd5a8a3d5",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/BadOptimizations-2.4.1-1.21.1.jar",
+      "size": 283566,
+      "sha256": "22e2467892d3706f43d1cf2aa637785bb8601c20b0098a82ab956e6a8fc4d2ba",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
+      "size": 786010,
+      "sha256": "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar",
+      "size": 481646,
+      "sha256": "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/blocktop-games-2.0.1+1.21.1-neoforge.jar",
+      "size": 3738992,
+      "sha256": "520d383281a03a53533f4b1c03034de46bd78327d6a366f5657f0ecbd24e4252",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/CameraOverhaul-v2.1.2-neoforge%2Bmc%5B1.21-1.21.1%5D.jar",
+      "size": 139528,
+      "sha256": "71fc41909c6c037df1993db5a30e5d1ffbfe8e7f266b98302292b750aca48013",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "size": 361486,
+      "sha256": "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "size": 1163890,
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "size": 18382,
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/concord_deco-2.4.0.jar",
+      "size": 1901941,
+      "sha256": "1b50c58c52ad2502cf5e6324f584709ff8a5c7b00b3ddad6933049f116dcf647",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Controlling-neoforge-1.21.1-19.0.5.jar",
+      "size": 77555,
+      "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
+      "size": 3481341,
+      "sha256": "42f582333ffe61366e68a9320d3c205153f2fdc5b53ad715b01543f85828e6b0",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
+      "size": 1240248,
+      "sha256": "51f7bacd997e7821bf927a96939c901dd3b8f6d5310fda672dc01140a6192da9",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/cruor-neoforge-1.21.1-0.1.5-beta.jar",
+      "size": 797990,
+      "sha256": "36563a079e52e9b4386385a752653d758762ba4fbf969489a039f4f71e0af659",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/cupboard-1.21.1-4.2.jar",
+      "size": 30517,
+      "sha256": "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
+      "size": 411934,
+      "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/curios_for_ammo_box-1.21.1-1.2.1.jar",
+      "size": 33702,
+      "sha256": "d0cd63627d26ce48d4479bbb9d5020e3f5bd25b8ed65738fd2eb836c9cd5ce9a",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/CustomNPCs-Unofficial-NeoForge-1.21.1.20251230.jar",
+      "size": 10789250,
+      "sha256": "6c28d87b215fc1191488194188ec8a39dd908ae7d2d887b7c9d7d463be0a162c",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/dtrchneo-1.0.6-neoforge-1.21.1.jar",
+      "size": 6421416,
+      "sha256": "d128d50f4c0415dbf47979a0c19665af51e5041a5a7cfb220ea8ffff3cce2a2c",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+      "size": 1524256,
+      "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/explosionoverhaul-0.2.3.0-neoforge.jar",
+      "size": 100092594,
+      "sha256": "f6f8040cf1a177cc771c2d5f32677323b4bb87b41db210877de0192489ed8af1",
+      "delivery": "release_asset",
+      "asset_name": "f6f8040cf1a177cc771c2d5f32677323b4bb87b41db210877de0192489ed8af1.bin"
+    },
+    {
+      "path": "mods/FastWorkbench-1.21.1-9.1.3.jar",
+      "size": 28635,
+      "sha256": "abf593ba1584c761f198989008d334c95932afe0a7c6b16af4baa16b54fd1449",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "size": 121559,
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ftb-essentials-neoforge-2101.1.10.jar",
+      "size": 217288,
+      "sha256": "a61de1b883ec9d6d652276f453e8e60b18bd315fef8c62f21d6545260d526587",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ftb-filter-system-neoforge-21.1.5.jar",
+      "size": 228337,
+      "sha256": "0d6b9fe2d0d26ed326ed074b18d436d51e2a610042577093b2bba71f895f243b",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ftb-library-neoforge-2101.1.40.jar",
+      "size": 1643436,
+      "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+      "size": 308430,
+      "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.4.jar",
+      "size": 639063,
+      "sha256": "5f5d93386b6a660439a77c5cfda67b47a957864a3a6462a015bcc8402bfbb5b3",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
+      "size": 638963,
+      "sha256": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Iceberg-1.21.1-neoforge-1.3.2.jar",
+      "size": 213853,
+      "sha256": "0d620c975619b04110b94a73d5b42d252563ff59c1eae9d21ab2ee7e38460a3c",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "size": 368896,
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/incontrol-1.21-10.3.1.jar",
+      "size": 357912,
+      "sha256": "ed80956fdc224d5a5284eabd92fcb20a3c0b559e23e011296ff29057f62613c7",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "size": 2540723,
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "size": 726853,
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.64.0.455.jar",
+      "size": 2375741,
+      "sha256": "f7a9de3d7ee07eed8d293a1a1a0f6afaac556eb43c103523457bd07ebb551e7b",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "size": 7364729,
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "size": 81808,
+      "sha256": "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "size": 774220,
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/lrtactical-neoforge-1.21.1-0.4.4.jar",
+      "size": 6622898,
+      "sha256": "cd827c46efe61d20fc1fb2aeda1072ecc3e78ca83a2b1ac1516d89863b4dae31",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+      "size": 347249,
+      "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/mma-1.0.5-neoforge-1.21.1.jar",
+      "size": 1008655,
+      "sha256": "a086445a07e6bc3b1764571e7c84fc1f86735502052632902508b5e4019861d8",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "size": 614138,
+      "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
+      "size": 25228113,
+      "sha256": "258623778012daad6fdd8793add3324b970df62a07c477697c43fe85deef1db6",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/mongolsinvasion-1.1.0-neoforge-1.21.1.jar",
+      "size": 315195,
+      "sha256": "be7404223c2349d8500068ad68d204484585d839e62f52a937f774dc03e9d4af",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "size": 73938,
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/MutantsZombies-1.3.1-NeoForge-mc1.21.jar",
+      "size": 450248,
+      "sha256": "e0631256277d4e7f595ed0d6bb1e46d3d6e7a1a830cc87c87d59d87f99fd5246",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/NeoForgeGGTU-1.2.3-mc1.21.1.jar",
+      "size": 2957370,
+      "sha256": "79266361bb09dade6b09f76a8d71b4b1a4dd67540694b32142cee516c303e47a",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Placebo-1.21.1-9.9.4.jar",
+      "size": 326063,
+      "sha256": "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "size": 203149,
+      "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/pointblank-neoforge-1.21-2.2.0.jar",
+      "size": 21542134,
+      "sha256": "203131e58706c623477bd6ccab91ff75e7b5389d33efa1339243cee26e7fe170",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Prism-1.21.1-neoforge-1.0.11.jar",
+      "size": 62031,
+      "sha256": "b6a1e585416c48d7d9fa53fc12c67122ad1f3a6965202b51d4e2c643ffca61c2",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Resourcify%20(1.21.1-neoforge)-1.8.7.jar",
+      "size": 2946897,
+      "sha256": "e36e59e9d4d389809d2ac2701104d64140fdcb7aedf09189b94b9596b8669894",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/screenshot_viewer-1.3.4-neoforge-mc1.21.1.jar",
+      "size": 122961,
+      "sha256": "a546878ee474237b0535115fec73c9758dd045fb15df7b4bb1cd1b559f077a6a",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "size": 77326,
+      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/simpletomb-1.21.1-1.4.4.jar",
+      "size": 284497,
+      "sha256": "bb9f1ccf10d88648534ac6fa8d688c2b56713b2bc5e3475b7a5f3b527b7e1c76",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/smoothchunk-1.21-4.4.jar",
+      "size": 15747,
+      "sha256": "b12cb6c8de15e65f749ec6421786fe62e2125b9b55b3c1f707d0400493c0fbad",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "size": 1292934,
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+      "size": 204230,
+      "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/spark-1.10.124-neoforge.jar",
+      "size": 3642581,
+      "sha256": "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar",
+      "size": 41638430,
+      "sha256": "f1003f5e6b9d8a6c5e27592aa33df9b88c87b71ff3b5e623f4224222ae140535",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
+      "size": 57247579,
+      "sha256": "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
+      "size": 68558038,
+      "sha256": "f07dc9cab8c3baa27bbbb740e38c30512cae38972d5d4792a3c0d21bc82ad601",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/tacz_bandits-1.3.jar",
+      "size": 335116,
+      "sha256": "3fd1f163c5a054328cafd5068e17bccf6e1bad48d33af70053d0856cfb63058a",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar",
+      "size": 93203,
+      "sha256": "0a5eb940c8fec3331552c2475158571a1e66bfc9b7ddc46a345c5edba4010f89",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/taczso-neoforge-1.21.1-1.4.3.jar",
+      "size": 249455,
+      "sha256": "2a306e7dbda752411224fbc4bdff8f3afa8a4c38ceae99cd3b3a5f962e62b67b",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/trashslot-neoforge-1.21.1-21.1.11.jar",
+      "size": 77535,
+      "sha256": "3289b5c84a79e63d83d4ce05d8e3e15b622b2e286e0770b86f00807974a77695",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/vb_neoforge_1.21.1_1.0.1_1.2.jar",
+      "size": 115685,
+      "sha256": "b2507b90c9033f19c66b9d91553b3741de46df069f4366804bd278500205863e",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/viewmodel_tuner-neoforge-1.21.1-1.1.1.jar",
+      "size": 49727,
+      "sha256": "6f4110add9810d57e491c76ee07c490498490f4e04ecccbe6a9de027434fa321",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "size": 2186351,
+      "sha256": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "size": 1427078,
+      "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/zarith-neoforge-1.21.1-0.3.0.jar",
+      "size": 11224898,
+      "sha256": "e24d320b5e6c1e6374365e4cd962ec0cb0ace19adc7c11c245c6acdfc2125cc5",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/zombie_variants-neoforge-1.0.3-1.21.1.jar",
+      "size": 406970,
+      "sha256": "3524cc3e22306aa47bc1be0ead99acf315102c4778b51ccd8b791186529efea6",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/zombiemod-1.1.0.jar",
+      "size": 3724122,
+      "sha256": "875df41515ec4a4aad276e7dd3ad23a62b504d4373ecb84761d6ff93a77761bf",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ZombiesBreakBuild-neoforge-1.21.1-1.7.0.jar",
+      "size": 355278,
+      "sha256": "fbb2a169e88b9218d7ecc576d40a8a9ee5a6cc7050e6a4ecb9f3e8494a4b0f43",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/zrikons_military_armor-1.0.3-neoforge-1.21.1.jar",
+      "size": 5030869,
+      "sha256": "534738febcc5f6ecf0ef3a25331656bfa40bb6b6867104cf25bae2719b04a6f9",
+      "delivery": "raw"
+    },
+    {
+      "path": "resourcepacks/TZP_1.21.1_2.7.zip",
+      "size": 15108502,
+      "sha256": "cb88c22e367a80edb38b692f2138437ee41af0d257cfc4526f432e09ea2b6561",
+      "delivery": "raw"
+    },
+    {
+      "path": "resourcepacks/Zombies Revamped.zip",
+      "size": 16212380,
+      "sha256": "520749da02fc95e099fc78e8cee0b30c38fd32d3e0c235da588c6feba7548499",
+      "delivery": "raw"
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "size": 1791406,
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+      "delivery": "raw"
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.8 (1).zip",
+      "size": 1134153,
+      "sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5",
+      "delivery": "raw"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "size": 567387,
+      "sha256": "4a61c33c87a7febe7ce898c51ca233683cd1d9854dd8fb7b0d039c88dec2fca2",
+      "delivery": "raw"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
+      "size": 567391,
+      "sha256": "f19bf3268669576485124b7a717980f46b6200cde146fa181e794a2df0f9c2da",
+      "delivery": "raw"
+    },
+    {
+      "path": "shaderpacks/Insanity-Shader-Universal-v1.650.zip",
+      "size": 1037373,
+      "sha256": "ed0ece7500307584a7bba09a872fde39df78fcfa1b90f3e4fac36da60e96a511",
+      "delivery": "raw"
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.9.zip",
+      "size": 1243081,
+      "sha256": "e207c3c7e2ca572457e03b998dbfa383fb1251324ad78ea7b7faee90b533d748",
+      "delivery": "raw"
+    }
+  ]
+}
