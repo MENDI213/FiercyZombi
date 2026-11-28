@@ -1,0 +1,8 @@
+#Sat Nov 28 17:07:46 MSK 2026
+FXAA=false
+LIGHT_SHAFT=false
+SHADOW_COLOR=false
+TAA=false
+VIGNETTE=false
+shadowDistance=192.0
+shadowMapResolution=1536

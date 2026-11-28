@@ -1,0 +1,71 @@
+#Enable additional diagnostic logs. Keep false in production.
+debugLogging = false
+
+#Mongol Invasions server-authoritative gameplay configuration.
+[invasions]
+	#Master switch for scheduled invasions.
+	enableInvasions = true
+	#Allow valid Overworld bed spawn points as invasion targets.
+	enableHomeInvasions = true
+	#Allow nearby vanilla villages as invasion targets.
+	enableVillageInvasions = true
+	#Minimum ticks between invasion attempts. 24000 ticks = one Minecraft day.
+	# Default: 72000
+	# Range: > 24000
+	minInvasionCooldown = 72000
+	#Maximum ticks between invasion attempts.
+	# Default: 168000
+	# Range: > 24000
+	maxInvasionCooldown = 168000
+	#Maximum simultaneous attackers in a scheduled invasion, including Genghis.
+	# Default: 16
+	# Range: 1 ~ 64
+	maxInvasionSize = 16
+	#Allow Genghis Khan to return after his first defeat.
+	allowGenghisRespawn = true
+	#Send a concise chat announcement when an invasion begins.
+	announceInvasions = true
+	#Chance for Genghis to ride a horse after the first invasion.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	mountedGenghisChance = 0.25
+	#Independent chance for each escort soldier to ride a horse.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	mountedSoldierChance = 0.15
+
+[villages]
+	#Allow newly processed vanilla villages to be occupied once.
+	enableOccupiedVillages = true
+	#Allow sandy vanilla villages to become peaceful Mongol villages before occupation is rolled.
+	enablePeacefulMongolVillages = true
+	#Spawn exactly one persistent themed iron golem when a peaceful Mongol village is established.
+	enablePeacefulVillageGolems = true
+	#Single persistent occupation roll per eligible village, from 0.0 to 1.0.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	occupiedVillageChance = 0.15
+	#Single persistent peaceful-Mongol roll for sandy villages, from 0.0 to 1.0.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	peacefulMongolVillageChance = 0.2
+	#Announce when a nearby sandy village is established as a peaceful Mongol village.
+	announcePeacefulVillages = true
+	#Allow invasion and garrison Mongols to target Villagers.
+	mongolsAttackVillagers = true
+	#Allow Mongols to target Iron Golems.
+	mongolsAttackIronGolems = true
+
+[traders]
+	#Allow rare friendly Mongol trader caravans.
+	enableMongolTraders = true
+	#Minimum trader cooldown in ticks.
+	# Default: 120000
+	# Range: > 24000
+	minTraderCooldown = 120000
+	#Maximum trader cooldown in ticks.
+	# Default: 240000
+	# Range: > 24000
+	maxTraderCooldown = 240000
+	#Announce a nearby Mongol caravan arrival.
+	announceTraders = true
