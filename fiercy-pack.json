@@ -1,0 +1,11 @@
+{
+  "id": "fiercyzombi",
+  "name": "FiercyZombi",
+  "version": "1.0.0",
+  "description": "Официальная сборка FiercyZombi для Minecraft 1.21.1 на NeoForge. Зомби-апокалипсис, оружие TACZ, конфигурации, ресурспаки и шейдеры.",
+  "minecraft_version": "1.21.1",
+  "loader": "neoforge",
+  "loader_version": "21.1.268",
+  "java_major": 21,
+  "recommended_ram_gb": 8
+}

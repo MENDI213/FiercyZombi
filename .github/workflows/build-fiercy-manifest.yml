@@ -1,0 +1,62 @@
+name: Build Fiercy manifest
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fiercy-manifest-main
+  cancel-in-progress: false
+
+jobs:
+  build-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout pack source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          lfs: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate SHA-256 manifest and large asset bundle
+        run: python scripts/build_fiercy_manifest.py --revision "$GITHUB_SHA"
+
+      - name: Publish large files as immutable release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="fiercyzombi-assets"
+          ASSET_DIR="dist/fiercy-release-assets"
+          if [ -d "$ASSET_DIR" ] && find "$ASSET_DIR" -type f -print -quit | grep -q .; then
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              gh release upload "$TAG" "$ASSET_DIR"/* --clobber
+            else
+              gh release create "$TAG" "$ASSET_DIR"/* \
+                --title "FiercyZombi content assets" \
+                --notes "Content-addressed files. Each asset name is its SHA-256 hash." \
+                --prerelease
+            fi
+          else
+            echo "No large release assets in this build."
+          fi
+
+      - name: Commit manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fiercy-manifest.json
+          if git diff --cached --quiet; then
+            echo "Manifest is unchanged"
+          else
+            git commit -m "chore: update FiercyZombi manifest [skip ci]"
+            git push origin HEAD:main
+          fi

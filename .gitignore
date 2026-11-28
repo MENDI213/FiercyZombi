@@ -1,0 +1,31 @@
+# Minecraft runtime / shared files (never commit these to the pack repo)
+assets/
+libraries/
+versions/
+runtime/
+natives/
+launcher_profiles.json
+*.log
+crash-reports/
+logs/
+screenshots/
+saves/
+options.txt
+optionsshaders.txt
+usercache.json
+usernamecache.json
+
+# Local development / temporary files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.part
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Generated GitHub Release assets
+dist/
+
+fiercy-manifest.json.tmp
