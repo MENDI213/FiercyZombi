@@ -1,3 +1,0 @@
-#Hide the enchantment glint on this mod's armor while it is worn.
-#Enchanted items still show the glint in inventories and when held.
-hideWornArmorGlint = true

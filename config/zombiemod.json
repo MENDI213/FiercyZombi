@@ -1,8 +1,0 @@
-{
-  "maxZombiesOnMap": 32,
-  "spawnDelaySeconds": 2.0,
-  "mobFollowRange": 32.0,
-  "armoredZombieChance": 0.15,
-  "waveTimeoutSeconds": 50,
-  "glowingZombiesCount": 5
-}
