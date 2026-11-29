@@ -1,0 +1,8 @@
+[
+  {
+    "mob": "minecraft:zombie",
+    "dimension": "minecraft:overworld",
+    "time": "range(0,12000)",
+    "result": "deny"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "maps": {
+    "default": {
+      "name": "default",
+      "zombieSpawnPoints": [],
+      "doors": {}
+    }
+  },
+  "selectedMap": "default"
+}

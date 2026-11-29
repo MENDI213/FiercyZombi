@@ -1,0 +1,16 @@
+[
+  {
+    "name": "night",
+    "conditions": {
+      "mintime": 12500,
+      "maxtime": 23500
+    }
+  },
+  {
+    "name": "day",
+    "conditions": {
+      "mintime": 23501,
+      "maxtime": 12499
+    }
+  }
+]

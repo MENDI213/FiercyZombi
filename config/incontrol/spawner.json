@@ -1,0 +1,20 @@
+[
+  {
+    "mob": "minecraft:zombie",
+    "persecond": 1.0,
+    "attempts": 30,
+    "amount": {
+      "minimum": 10,
+      "maximum": 20,
+      "groupdistance": 20
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "mindist": 20,
+      "maxdist": 40,
+      "minheight": -64,
+      "maxheight": 320,
+      "maxthis": 900
+    }
+  }
+]
