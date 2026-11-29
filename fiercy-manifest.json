@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "78fe799ff491982c2038260f98c94839828b781f",
+    "revision": "83f8433f0b5c1938c9d3532861ad39e6e034296f",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-11-29T12:11:32Z",
+  "generated_at": "2026-11-29T12:52:56Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1573,12 +1573,6 @@
       "path": "mods/ZombiesBreakBuild-neoforge-1.21.1-1.7.0.jar",
       "size": 355278,
       "sha256": "fbb2a169e88b9218d7ecc576d40a8a9ee5a6cc7050e6a4ecb9f3e8494a4b0f43",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/zrikons_military_armor-1.0.3-neoforge-1.21.1.jar",
-      "size": 5030869,
-      "sha256": "534738febcc5f6ecf0ef3a25331656bfa40bb6b6867104cf25bae2719b04a6f9",
       "delivery": "raw"
     },
     {
