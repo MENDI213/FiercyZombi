@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "83f8433f0b5c1938c9d3532861ad39e6e034296f",
+    "revision": "5c8b156b84a993d1cc0936abdba0e5bb96493e61",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-11-29T12:52:56Z",
+  "generated_at": "2026-11-29T19:25:46Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1282,12 +1282,6 @@
       "delivery": "raw"
     },
     {
-      "path": "mods/geckolib-neoforge-1.21.1-4.9.4.jar",
-      "size": 639063,
-      "sha256": "5f5d93386b6a660439a77c5cfda67b47a957864a3a6462a015bcc8402bfbb5b3",
-      "delivery": "raw"
-    },
-    {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
       "size": 638963,
       "sha256": "a2d5340c5977a5fbfc74df12f6b43f9ed8f13960310b38863b87836775e3a6ca",
@@ -1483,12 +1477,6 @@
       "path": "mods/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar",
       "size": 41638430,
       "sha256": "f1003f5e6b9d8a6c5e27592aa33df9b88c87b71ff3b5e623f4224222ae140535",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
-      "size": 57247579,
-      "sha256": "fa3a09f15265a4065a566960a8deab315f6c601a5f9a542840b362d455dd5470",
       "delivery": "raw"
     },
     {
