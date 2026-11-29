@@ -15,15 +15,1059 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "ae456f085c527b43501d3202516594b84cbf49dd",
+    "revision": "9d5496a055fa36ec46f784699beae062906720ba",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-11-28T18:00:13Z",
+  "generated_at": "2026-11-29T11:02:41Z",
   "files": [
+    {
+      "path": "config/alltheleaks.json",
+      "size": 398,
+      "sha256": "2437057bda7e53d91e7a8c400da308a8d848fbdcc80ed845a9c8dbdabd071482",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ambientsounds-client.json",
+      "size": 4198,
+      "sha256": "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/appleskin-client.toml",
+      "size": 1353,
+      "sha256": "6a3624ed584e6d2c4323957c3ca3d17bf2c01c7bbb73b9ee487378ff69d88aba",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/artifacts/client.toml",
+      "size": 989,
+      "sha256": "5d5e5396bd96e9aec5253fd3e39dc116e23bd1a566215c75a21e8d6acb8a2030",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/artifacts/general.toml",
+      "size": 2268,
+      "sha256": "f262c61f4f63bfd3c3e2fa5ed30176b9d447755725ff0dfe08b84df26faca607",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/artifacts/items.toml",
+      "size": 19791,
+      "sha256": "ba1c03720d57a53b8122041a017e6780539813ec7cbb2040bdc7bcbfcf3a6882",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/badmobs-common-1.toml.bak",
+      "size": 94262,
+      "sha256": "40fb8ef028e87318ed8384682bc7e498398f7069684b9f928fde1065507980df",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/badmobs-common-2.toml.bak",
+      "size": 89022,
+      "sha256": "cc5607cc3c111b97f4298922eda56c1ace6e447bf249d862fec46bc7fd74f014",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/badmobs-common.toml",
+      "size": 96675,
+      "sha256": "81ae2a5bc954a02a66dfeeadef99b7b64e027a62621447451cbf7e13ce5098f5",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/badoptimizations.txt",
+      "size": 3458,
+      "sha256": "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/blocktop-games/client-settings.json",
+      "size": 167,
+      "sha256": "90c4fc2feadc34b3fe5e5dc3521f2264a841a27edcc7358f0d98b8ae6400fa1a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/blocktop-games/decks/deck.json.example",
+      "size": 111,
+      "sha256": "abf68c6cbde51dc86f1c0a132e4a8bf4d58c86ee2c69416ac60e927b869f5ff2",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/blocktop-games/decks/КАК_ДОБАВИТЬ_КОЛОДУ.txt",
+      "size": 3319,
+      "sha256": "6bbdd8b4b36f0d7e24ef9b9f97017dddf5e4441ea4956223a186018ae0876dc4",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/blocktop-games/decks/ШАБЛОН_КОЛОДЫ.png",
+      "size": 6262,
+      "sha256": "1b595937ebaefa26569a802c8c507a685dae200019b382ddafea4ac1d8029424",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/cameraoverhaul.toml",
+      "size": 10386,
+      "sha256": "49ad550d535bcad7a5f00c42410fdc8f6e030af26846d772dfab0599870ec942",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/carryon-client.toml",
+      "size": 582,
+      "sha256": "c3cbcb17ade590daf230373d51457732bc8d9dd1039f7947b6bf564e38df1d9c",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/carryon-common.toml",
+      "size": 9021,
+      "sha256": "8e367f5171aabc7337f94a1b70045bad620ef99ce28c6d42708806af561ad249",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/concord_deco-client.toml",
+      "size": 840,
+      "sha256": "e5cd2e68d285737fdec3b0f41a5cb60e10eba3a8bc6594e037c3aa6caaa4303c",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/crash_assistant/config.toml",
+      "size": 23817,
+      "sha256": "47729fb027b1a1acb79fb876a6e049a1b17ba4ffbab887373a23ec9201251e65",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/crash_assistant/crash_assistant_localization_overrides/README.md",
+      "size": 2650,
+      "sha256": "943e1c3672b8a03f27519b357091133205119c7b3db2fcc4c25b597cabf8926d",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/crash_assistant/scripts/log_analysis/example.jexl",
+      "size": 3495,
+      "sha256": "adde7e5e42b9d716f14a9bc49797999a21a0ee05cc67e71410a232f830115b3b",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/crash_assistant/scripts/startup/example.jexl",
+      "size": 4408,
+      "sha256": "346378f04a9e7319cdcb405fad82d6e7f1b36b39e0e4129c00a226b49f41cf37",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/creativecore-client.json",
+      "size": 23,
+      "sha256": "acb6c8c1394d4d6f2d0c98d5c314c5ef8ad34b8a76f0a420fc596733bcbc51ac",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/creativecore.json",
+      "size": 274,
+      "sha256": "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/cruor-client.toml",
+      "size": 9453,
+      "sha256": "4dd934882f9fa5de31dde7082ec1b9ff19a4225dea32bf38beb6a5a786abcc85",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/cruor-common.toml",
+      "size": 364,
+      "sha256": "e9cab2ac09ad31c46a6a0fe30aa5ce91d5e220c43e54b0a1d93783092f183e05",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/cupboard.json",
+      "size": 1324,
+      "sha256": "9168e98ef6f9cd59205a3ae7915cfa5cbfca5bc0d1dfd9839e25bb3eff96ac9d",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/curios-client.toml",
+      "size": 741,
+      "sha256": "f1e31eed2ff11e1c6eda6517dc8b24dabd5b752ba1f8a3503c5ce750af1fc7b4",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/curios-common.toml",
+      "size": 155,
+      "sha256": "16c71790deac2bbdea0099e39cdf8eb47b3dd7ef6337b69ba9fce793a1bf9674",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/curios-server.toml",
+      "size": 467,
+      "sha256": "3c34cf9f7918c6a9ec15b14a87aa4570a751c1688f8ac01cb2e9acfb9392a734",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/curios_for_ammo_box-common.toml",
+      "size": 671,
+      "sha256": "04e805257f249b3c1984481910423f985ea11dd27178df950269f0f1490e5d47",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/CustomNpcs.cfg",
+      "size": 1617,
+      "sha256": "be3863da26add14ddf51264aa9d102d873007528188cf9e040d8fe45bd47816c",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/durakpp-wagers.json",
+      "size": 1792,
+      "sha256": "52742c41e22354b20f1bb637f9affa6d8220a6fdec41b77109641639b7c4b499",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/entityculling.json",
+      "size": 2248,
+      "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/explosionoverhaul/DestroyingBlacklist.json",
+      "size": 957,
+      "sha256": "f9e0c580935608fbe48158370464aa1df79225cb448a6ea6846dfffdd4fcc5d1",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/explosionoverhaul/explosionoverhaul-client.toml",
+      "size": 6301,
+      "sha256": "433dcf0741ef4ab567d0f8217a40c5537b9aba8bd93e2e80b0859850618a5d22",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/explosionoverhaul/explosionoverhaul-common.toml",
+      "size": 9832,
+      "sha256": "55551a0a8a2370142838785f39117e9292f6befb708f48106d0b1f53295968c7",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/explosionoverhaul/ExplosionSourceBlacklist.json",
+      "size": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/explosionoverhaul/GlassBlacklist.json",
+      "size": 2022,
+      "sha256": "f78e3dc6590c2838db14377251cdc814fe69a1e3eafadcbc8ef5f0061abcffe0",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/explosionoverhaul/README.md",
+      "size": 929,
+      "sha256": "43a6695ac6c203507d4f8a831f45a901b3301f5b0005962b6895ab43aabc7686",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/fastbench.cfg",
+      "size": 522,
+      "sha256": "fe014b978a15ec5008eac8b2acceefbd93dde1a89faf41ca47ef80360b1f170e",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "size": 1579,
+      "sha256": "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/flywheel-client.toml",
+      "size": 623,
+      "sha256": "9a8019a2819cf8f27a30c0788b458ed7e9b6d749faea23d8feafa0424c4bb568",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/fml.toml",
+      "size": 1518,
+      "sha256": "29af1d3110dd9d9a7759747df01b02a925fe55c90550498c683a4163dcd04cbf",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/fracturepoint-common.toml",
+      "size": 1199,
+      "sha256": "36cfbfba61d48644581558a549798a1d8786b5820a66fbb90dbd79c9c0b5e74b",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ftbessentials.snbt",
+      "size": 10351,
+      "sha256": "f55ca157708b8b73fe70763ac611b9d3552ffe0eccf57ef0e754bec91ac096d6",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ftblibrary-client.snbt",
+      "size": 1578,
+      "sha256": "dc1c9fd54ebd5db32c19fb296bce5bf85eeab5d2fa416484dd97f3a6cfea9b30",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ftbteams-server.snbt",
+      "size": 1088,
+      "sha256": "9bd37cc28e98715609164df1cf0320a92ed64ee25640844664246956bbfe03ae",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/immediatelyfast.json",
+      "size": 1114,
+      "sha256": "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol-server.toml",
+      "size": 378,
+      "sha256": "f0e413d1b39f86a2542c8019b9ae1ad75bf052f1b83d268f1afa26b8bbe3976b",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/areas.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/breakevents.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/effects.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/events.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/experience.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/leftclicks.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/loot.json",
+      "size": 3,
+      "sha256": "94aeb2d1f95b0496a43379e486d9aaa8fb6e26b3780f69fda4cfe4d0c3c34747",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/phases.json",
+      "size": 206,
+      "sha256": "faa375da3c1ee03415f527f0d7f39a6592f8d03824b90c36acc056f01e07130b",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/placeevents.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/rightclicks.json",
+      "size": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/spawn.json",
+      "size": 133,
+      "sha256": "a80b4b32c6be360cb343c80d7b3762d72e8cd08c38b131ef272538792ccc3634",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/incontrol/spawner.json",
+      "size": 354,
+      "sha256": "7a8e8ed39a509f4066bd2a7b8f1ab23a4255b5cbc4bf8a7eb9878ae2cb6ba6c5",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/iris-excluded.json",
+      "size": 31,
+      "sha256": "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/iris.properties",
+      "size": 291,
+      "sha256": "2750918a2bb838b2b81c5982c5642c294cc157bc1f8059bb8a2a170730ea53c5",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jade/hide-blocks.json",
+      "size": 149,
+      "sha256": "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jade/hide-entities.json",
+      "size": 243,
+      "sha256": "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jade/jade.json",
+      "size": 1089,
+      "sha256": "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jade/plugins.json",
+      "size": 2346,
+      "sha256": "09159a62ab952d2fa4167982ff048cb5ebdedcc5ec12f81c3b93944f22dc543d",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "size": 2350,
+      "sha256": "49b3453c8b9ee9fd0dc74fb1cb885378aaa0f9e5198d41bd2256faf86275e08b",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/blacklist.json",
+      "size": 19,
+      "sha256": "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/client/default/jei-client.ini",
+      "size": 16310,
+      "sha256": "ea28f776fb6bde9bd984237fb59da70b5be7d70104cab02978e20f4c62e0e463",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/client/default/jei-colors.ini",
+      "size": 1639,
+      "sha256": "1372b094bf8f1d444f04cf4da7f9dc05c445d7ab5b3f73ecd7cfbef79ccad1d7",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/client/default/jei-debug.ini",
+      "size": 1138,
+      "sha256": "6fbae6db21c604fa008d2e4a696789c1fd2fccdbc741194c8fdfb3f1cd8bdc05",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/client/default/jei-mod-id-format.ini",
+      "size": 847,
+      "sha256": "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/client/ingredient-list-mod-sort-order.ini",
+      "size": 599,
+      "sha256": "558ab55fe1c560ab37fc2f9df99168b37c88779a8dd11e91a0d8b6f4f30a4cd8",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/client/ingredient-list-type-sort-order.ini",
+      "size": 99,
+      "sha256": "fd4ad87916ab7e3fba03d83f88898ee77c77051f23006e82a62d666bc71a38ef",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/client/recipe-category-sort-order.ini",
+      "size": 855,
+      "sha256": "0451ee9695d4c293163fd4a5ff2732fb844fe7f280015676baf0884c5fb72507",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/server/world/default/jei-server.ini",
+      "size": 738,
+      "sha256": "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/world/local/Новый мир (1)/lookupHistory.json",
+      "size": 127,
+      "sha256": "0bbb3d6127e17d0c6340b0ed7417be9aaf360f76e497ad374ffaf099f2e1e961",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/jei/world/local/Новый мир/lookupHistory.json",
+      "size": 123,
+      "sha256": "6f7b35b4385e454d0a41b80e87fb11ebb1fe83c72fe6ef47cd628d5523389e3a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/legendarytooltips.toml",
+      "size": 9195,
+      "sha256": "ba2cce41d2777d8462be391f5c99763cca383beff9b91e6d0c844ad56a26feb3",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/lithium.properties",
+      "size": 267,
+      "sha256": "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/lrtactical-client.toml",
+      "size": 208,
+      "sha256": "65fb26e32cd78fead4e590df81c527d5356d4bf85bbffa23d07f6f780acf5130",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/lrtactical-common.toml",
+      "size": 362,
+      "sha256": "da5de85aaf6e9dcbee5dbfa1489d12e0b34e399f84088a6d87c028c498d88d63",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/lrtactical-server.toml",
+      "size": 503,
+      "sha256": "f62d38c0e626ac618bd83a54cae8f9cbad980bff010b31c6a8ecb2a2b5fc719f",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/mezz_config/client/default/settings.ini",
+      "size": 1414,
+      "sha256": "1ea4410cacf1baa6ee372daf59d4c5989ad944c0eaf26f043d702f13bad204b1",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/modern_military_armor-client.toml",
+      "size": 160,
+      "sha256": "329d8a7b9bdb60f085c4eb42e62ed33f63f8242988c965e4d32abe6ed93651b4",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/modernfix-common.toml",
+      "size": 103,
+      "sha256": "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "size": 5491,
+      "sha256": "cda1de84880f439d9c8a025861a483d51972e76b8a5a6a253dd0196aec821ac5",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ModernUI/bootstrap.properties",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ModernUI/client.toml",
+      "size": 9399,
+      "sha256": "2b40d0b1d15c5e643884c94d98f9a361ab21512c0cbbd3cd4c178231a02777c2",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ModernUI/common.toml",
+      "size": 337,
+      "sha256": "4d62633c4dff81eec0d7559e389346a906a73bcc100fb92299a0c8a6ddf32ceb",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ModernUI/text.toml",
+      "size": 6065,
+      "sha256": "76f71651b68eccfbe4efa74874f9b4a62a40a9a039181e99ab3a4d1a30395161",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/mongolians-server.toml",
+      "size": 2499,
+      "sha256": "6f3dc6a628f3afcb205963d7d3a8543c0ae84af4da20a457a23c5c0bfcdda271",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "size": 135,
+      "sha256": "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/mutantszombies-server.toml",
+      "size": 1057,
+      "sha256": "4a24a614dff6c335707b47898979f79b04ec5d86fa43854a7f16e213ae848436",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/neoforge-client.toml",
+      "size": 570,
+      "sha256": "a5f0eb38f8daf8574f7672a8393a0ab5c668d6ec6e7ae43fc8669e928786929d",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/neoforge-common.toml",
+      "size": 1034,
+      "sha256": "0f6d56b78517db000f8326f434f10c3c6ebcb5504fe632123e8e740df397805b",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/neoforge-server.toml",
+      "size": 1167,
+      "sha256": "0f1415d7fef6d7f6194275501d500b633dd3310aea40d64128edd1b096372f60",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/placebo.cfg",
+      "size": 478,
+      "sha256": "6bbc71c6dc18b1ba4952e1bc54ed2b98c3a90f04cec4257ec3f7566cdf0c0e2a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/pointblank-common.toml",
+      "size": 3959,
+      "sha256": "903fa876c5355a0c44c42729ebf275bf393ddd699fe62374803f1a7cac7ea829",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/pointblank-items.toml",
+      "size": 11242,
+      "sha256": "f26f86a3f808a56f5fd454bf431e27b9837847b87910e6e88918d8c6d3c6b12a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/pointblank_passthrough_interaction-common.toml",
+      "size": 981,
+      "sha256": "364b1402401802564e553c0df270e77063f1076f79be2b395b27a75d1cc67e42",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/pointblank_recipe.json",
+      "size": 98,
+      "sha256": "deee5f948f015f8ac24848faecb21ddd8bf9bcfbe873d17f2e846948adec1262",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ponder-client.toml",
+      "size": 615,
+      "sha256": "57fe579bf4cdbcab6c6702dc0dad2727b899f07f28fea686bca1e4b25b20bbfb",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ragdollified/ragdollified-client.toml",
+      "size": 2295,
+      "sha256": "ff0c43c3386ddfb15cd64a94569a088ad49c42e2f21b2b19921bb94110fec47d",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ragdollified/ragdollified-common.toml",
+      "size": 17505,
+      "sha256": "bdbc592b82609672fdcd52418e58ab0d45c38ee8421dfa36ec886a45747908ee",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ragdollified/ragdollifiedamp-common.toml",
+      "size": 5030,
+      "sha256": "c24e10082e0120f79c977094f1632efcb96a5718f5b3cec425f0487f39ba4744",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ragdollified/ragdollifiedpr-client.toml",
+      "size": 1324,
+      "sha256": "215ef7450d4fbcd052883e5b2eb207ea519ba824168322925965137f69fbaee2",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/ragdollified/ragdollifiedpr-common.toml",
+      "size": 2605,
+      "sha256": "2dd3e433d6b7e5bc2ed7ac0dfe207ff2e3e3ba82b6ad9341649973093cea6e12",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/resolutionscaler.json",
+      "size": 3329,
+      "sha256": "c1e7e8d3668b586926b2d080cc4409904151fb80e053dcd67a3cfab83d7d319c",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/resourcify.json",
+      "size": 275,
+      "sha256": "ade1b4a28332a849a0b3dfe006db3d1ef22810301999316fd58a34b130968fb5",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/screenshot_viewer-client-1.toml.bak",
+      "size": 2929,
+      "sha256": "967cd8f86df8b76b093827d830d47a0fe9e95857122456124e550db8cc2bb046",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/screenshot_viewer-client-2.toml.bak",
+      "size": 2929,
+      "sha256": "967cd8f86df8b76b093827d830d47a0fe9e95857122456124e550db8cc2bb046",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/screenshot_viewer-client-3.toml.bak",
+      "size": 2929,
+      "sha256": "967cd8f86df8b76b093827d830d47a0fe9e95857122456124e550db8cc2bb046",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/screenshot_viewer-client-4.toml.bak",
+      "size": 2929,
+      "sha256": "967cd8f86df8b76b093827d830d47a0fe9e95857122456124e550db8cc2bb046",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/screenshot_viewer-client.toml",
+      "size": 2929,
+      "sha256": "967cd8f86df8b76b093827d830d47a0fe9e95857122456124e550db8cc2bb046",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/securitycraft-client.toml",
+      "size": 1994,
+      "sha256": "dfe02436cf818f9fd6606446802acced2069534fe45f823206bfdd5324adaa13",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/securitycraft-server.toml",
+      "size": 8204,
+      "sha256": "3bc7c384f456a62d04bdc52c86ff1ddb1bf9874c18a8ac0d5e414ec4d1590fce",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/simplebedrockmodel-client.toml",
+      "size": 172,
+      "sha256": "e11864585e320695f39efc4584ed61211d8de09cb0a6bfb146a35a685e51bdde",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/simpletomb.toml",
+      "size": 2216,
+      "sha256": "bce4edb6537f398a74f84ec2ce2494bee09a182c4be635bf246abaa2b9821027",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/smoothchunk.json",
+      "size": 1137,
+      "sha256": "79e541346259e3db5e3fbf617e6ef11396f50b930be3f9670c0b82727cf19121",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/sodium-fingerprint.json",
+      "size": 427,
+      "sha256": "df067daa96c9c3a2b5462b4d22fca338e90243c0f32f9588463572da26c1ef65",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "size": 258,
+      "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/sodium-options.json",
+      "size": 762,
+      "sha256": "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/sound_physics_remastered/occlusion.properties",
+      "size": 4612,
+      "sha256": "cb08fad009eefaaf888bb4324c351ac426a49fb0db7cb75c4fddbcdcf8d8f414",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/sound_physics_remastered/reflectivity.properties",
+      "size": 4500,
+      "sha256": "bc029afc200ba2fba522a27245d65c8e5db0f20cd0eddd5873a316054d962923",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/sound_physics_remastered/sound_rates.properties",
+      "size": 96077,
+      "sha256": "e9ac6c33e338cdf5d6bb39b9a33b018fedc4129d327de3b0c34ae5c3c48fcff5",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "size": 5005,
+      "sha256": "9573c64dd047712ef1c7ec7f8e2a2b442906f7272eb0c0c73986fc876a3e6235",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/spark/config.json",
+      "size": 117,
+      "sha256": "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/spark/tmp-client/about.txt",
+      "size": 575,
+      "sha256": "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/spark/tmp/about.txt",
+      "size": 575,
+      "sha256": "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/superbwarfare-client.toml",
+      "size": 4321,
+      "sha256": "c9e95b57afed575f39ba990be63d14c9d86c10281e1dadb4c40cbeb2b64a4742",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/superbwarfare-common.toml",
+      "size": 454,
+      "sha256": "cd8f3f54b28b199d9b31104788f30430dcc0c5de571dac45ae68dc159dee6232",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/superbwarfare-server.toml",
+      "size": 16644,
+      "sha256": "0d10d7f78f937b75ffca12f89f52cddcf192befdb7a06027439ae0a287894631",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/tacz-client.toml",
+      "size": 6216,
+      "sha256": "a2054fce5c58e20d684901d0d5bb225554384fedb1699866e967436836ef4db9",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/tacz-common.toml",
+      "size": 4144,
+      "sha256": "33321421adbd3bc97cf7e2ce58b313afa1d94d21d9a157c81faa9007f05816e3",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/tacz-pre.toml",
+      "size": 214,
+      "sha256": "7760750454ef480008f25f13dd654ee1146a92b12bf7dbc104404ad3499c782b",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/tacz-server.toml",
+      "size": 3156,
+      "sha256": "af1d06ab8485b7ede9699f4e2e001f9a0a6246e1f420b6b033406c162d95f527",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/tacz_bandits-common.toml",
+      "size": 703,
+      "sha256": "3abe0d0453266800fe327bd822e74d9e09318829eaabb6c7bfc7053947537c6a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/tacz_x_guns_lights_addon-client.toml",
+      "size": 2392,
+      "sha256": "a38ed1d96c8f408eb037c50f04975feb4b5ce7dbf30c970c94b80ef36e654759",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/taczso-client.toml",
+      "size": 6283,
+      "sha256": "96d17f62755f80cdda1a921d4c108a1fef6748fae76ca8423288d94a3707464e",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/taczso-common.toml",
+      "size": 1319,
+      "sha256": "8340e3d8871fbc82b234104f6031eff7733c7bfae38c4900fe22af9266eb8631",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/transition.json",
+      "size": 97,
+      "sha256": "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/trashslot-common.toml",
+      "size": 742,
+      "sha256": "e206fb54c03e7d6c3c4661cf2e01b7c704b3265f9200cb382e5ed6aba2c18fb3",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/trender.json",
+      "size": 47,
+      "sha256": "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/vb-server.toml",
+      "size": 830,
+      "sha256": "d9d8b9763e4b79ecca639f4510b7c5473cc9512ba78ee34824fedbd550df929a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/viewmodel.json",
+      "size": 414,
+      "sha256": "91b1b846a846c07f2c5e8b472c61025465a0469c74fe6c79fbef76271c8fa055",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/warborn-armor.toml",
+      "size": 1294,
+      "sha256": "3edb0017c5d9b4ac63cb91b1d8f4ed91ac6f7adc75b1a9a44a63f49d18b281d2",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/lib/client.cfg",
+      "size": 26,
+      "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "size": 236,
+      "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "size": 121,
+      "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "size": 75,
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/client.cfg",
+      "size": 235,
+      "sha256": "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/common.cfg",
+      "size": 147,
+      "sha256": "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "size": 5531,
+      "sha256": "b8ddf54611a9ab8c53177fc0d062321e9e731192b65b9e50d0fcb38a86a91696",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_server.json",
+      "size": 4597,
+      "sha256": "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/default.cfg",
+      "size": 3921,
+      "sha256": "5a5c0a25fb3cca39c8b36704edbb4902ea2459d495af906eea447f6b7ccdab5c",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json",
+      "size": 5531,
+      "sha256": "b54c6eedcb752d1235c6ea60dc365d4d1621c4c80768faaac4347e76d4e10a13",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
+      "size": 684,
+      "sha256": "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/minimap/server_profiles/default.cfg",
+      "size": 75,
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "size": 521,
+      "sha256": "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/world-map/common.cfg",
+      "size": 141,
+      "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "size": 1619,
+      "sha256": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "size": 75,
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "size": 122,
+      "sha256": "cece60604b8de5e978141c981c1ed85227c8f30697a513869012b06dd15fcf02",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/xaeropatreon.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/zombiedrops.json",
+      "size": 294,
+      "sha256": "28ff9e7692ef07d4d387b902a65d7a742c5ec2fe044abcad01ab4bfc3aa39338",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/zombiemobs.json",
+      "size": 590,
+      "sha256": "7d7dfbf828f74308e6d0925a261d4ffced4b3c1cc80613db08929e97f593ca8e",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/zombiemod-maps.json",
+      "size": 144,
+      "sha256": "65282b50d06dd48fe4d16823808e4ae011b7499e8d452a9093feb7568f144b51",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/zombiemod.json",
+      "size": 168,
+      "sha256": "640253cf030b0724b55eb6ec4e5b3ab05f1ef37620964187b4cd4cb26fcf9093",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/zombies-break-build.toml",
+      "size": 6632,
+      "sha256": "4ca506b6664fc055e6ae97e25cc083811b5f81f8bef6e69ec4c423db16846626",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/zombies-break-build.toml.bak",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "delivery": "raw"
+    },
     {
       "path": "mods/[1.21.1] SecurityCraft v1.10.2.1.jar",
       "size": 5193371,
       "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar",
+      "size": 916002,
+      "sha256": "7b1a78308bd720c08f96e045e444c18f3f8b2be71cc4341e546ca6d7a672b7e6",
       "delivery": "raw"
     },
     {
@@ -99,6 +1143,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/Chekushka v1.0 (1.21.1).jar",
+      "size": 6090753,
+      "sha256": "9c23e9af5202c5938d530bff7ed33070959e31549948cf63b597f2276cee50f2",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "size": 1163890,
       "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
@@ -114,6 +1164,12 @@
       "path": "mods/concord_deco-2.4.0.jar",
       "size": 1901941,
       "sha256": "1b50c58c52ad2502cf5e6324f584709ff8a5c7b00b3ddad6933049f116dcf647",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ConstructionWandsRevived-1.21.1-4.0.14-NeoForge.jar",
+      "size": 498193,
+      "sha256": "62e2e0b866d12bf0c8d751c992548cf09fb6fdadd67602d5c7ddc9223cf67016",
       "delivery": "raw"
     },
     {
@@ -193,6 +1249,12 @@
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
       "size": 121559,
       "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar",
+      "size": 551478,
+      "sha256": "2be822ae8f0eda2cb32cb98b1bd63ea7af3a70fdb12dbc28decd9468ea373870",
       "delivery": "raw"
     },
     {
@@ -388,6 +1450,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/simply_traps-1.9-neoforge-1.21.1.jar",
+      "size": 151538,
+      "sha256": "b353837acd66961d18ea4e1fcf456207486e48c91954d36080eb6494451765b9",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/smoothchunk-1.21-4.4.jar",
       "size": 15747,
       "sha256": "b12cb6c8de15e65f749ec6421786fe62e2125b9b55b3c1f707d0400493c0fbad",
@@ -466,6 +1534,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/worldedit-mod-7.3.8.jar",
+      "size": 6222854,
+      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
       "size": 2186351,
       "sha256": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
@@ -529,6 +1603,12 @@
       "path": "shaderpacks/BSL_v10.1.8 (1).zip",
       "size": 1134153,
       "sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5",
+      "delivery": "raw"
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.8 (1).zip.txt",
+      "size": 149,
+      "sha256": "8581bfedec8bc959d93030f0c7f936768d87ef0580bd8919c2a771beeb9885a9",
       "delivery": "raw"
     },
     {
