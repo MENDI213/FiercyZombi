@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "5c8b156b84a993d1cc0936abdba0e5bb96493e61",
+    "revision": "b1e14b721d17908845a8269270aaa8c9366c4ff1",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-11-29T19:25:46Z",
+  "generated_at": "2026-11-29T19:42:22Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1065,9 +1065,9 @@
       "delivery": "raw"
     },
     {
-      "path": "mods/AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar",
-      "size": 916002,
-      "sha256": "7b1a78308bd720c08f96e045e444c18f3f8b2be71cc4341e546ca6d7a672b7e6",
+      "path": "mods/ai-improvements-1.21-0.5.3.jar",
+      "size": 28984,
+      "sha256": "795618769ff1ac782750be9e8faaf3e3d212f1687c3baab98c1282a98a63a41e",
       "delivery": "raw"
     },
     {
@@ -1101,6 +1101,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/async-neoforge-0.2.0alpha-1.21.1.jar",
+      "size": 339507,
+      "sha256": "a6642af5a3fd83a377e085b7b23c0878ac25472ebcc8c8a885dd0202c63d8572",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/badmobs-neoforge-1.21.1-21.1.1.jar",
       "size": 31421,
       "sha256": "046886dcf78abc26bb6ec3a6f209a4326cd055ee40ef696d2572656bd5a8a3d5",
@@ -1128,12 +1134,6 @@
       "path": "mods/blocktop-games-2.0.1+1.21.1-neoforge.jar",
       "size": 3738992,
       "sha256": "520d383281a03a53533f4b1c03034de46bd78327d6a366f5657f0ecbd24e4252",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/CameraOverhaul-v2.1.2-neoforge%2Bmc%5B1.21-1.21.1%5D.jar",
-      "size": 139528,
-      "sha256": "71fc41909c6c037df1993db5a30e5d1ffbfe8e7f266b98302292b750aca48013",
       "delivery": "raw"
     },
     {
@@ -1176,12 +1176,6 @@
       "path": "mods/Controlling-neoforge-1.21.1-19.0.5.jar",
       "size": 77555,
       "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
-      "size": 3481341,
-      "sha256": "42f582333ffe61366e68a9320d3c205153f2fdc5b53ad715b01543f85828e6b0",
       "delivery": "raw"
     },
     {
@@ -1246,9 +1240,21 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/female_zombie_mod-1.21.1-1.6.jar",
+      "size": 52109151,
+      "sha256": "d25afcf0ace0a069043108e85c11c394e4d37ea166d3ebdd4bae05351e1bd4cd",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
       "size": 121559,
       "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/FiercyMoney-1.21.1-1.9.5-NeoForge.jar",
+      "size": 5292896,
+      "sha256": "d6dd50cb6c62a9477c5621e1038c86f180ecb7e6abd423b17a3526fc33ab6208",
       "delivery": "raw"
     },
     {
@@ -1351,6 +1357,12 @@
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
       "size": 347249,
       "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/military_turrets-neoforge-1.21.1-2.1.0.jar",
+      "size": 752010,
+      "sha256": "d56e36f9b94826c1be6b796116d05342a72c3d6fd9fdb2d31d1a5126acd7a377",
       "delivery": "raw"
     },
     {
@@ -1492,6 +1504,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/tacz_turrets-neoforge-4.4.1-1.21.1.jar",
+      "size": 1685204,
+      "sha256": "ae9e417d50be46375c137b9aad7e3402356a79fa2b496c9828d685ec93743f54",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar",
       "size": 93203,
       "sha256": "0a5eb940c8fec3331552c2475158571a1e66bfc9b7ddc46a345c5edba4010f89",
@@ -1561,6 +1579,12 @@
       "path": "mods/ZombiesBreakBuild-neoforge-1.21.1-1.7.0.jar",
       "size": 355278,
       "sha256": "fbb2a169e88b9218d7ecc576d40a8a9ee5a6cc7050e6a4ecb9f3e8494a4b0f43",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/zrikons_military_armor-1.0.3-neoforge-1.21.1.jar",
+      "size": 5030869,
+      "sha256": "534738febcc5f6ecf0ef3a25331656bfa40bb6b6867104cf25bae2719b04a6f9",
       "delivery": "raw"
     },
     {
