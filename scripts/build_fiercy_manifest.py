@@ -20,6 +20,9 @@ ROOTS = (
     "mods", "config", "defaultconfigs", "kubejs", "tacz",
     "resourcepacks", "shaderpacks", "datapacks",
 )
+ROOT_SETTINGS_FILES = frozenset({
+    "options.txt", "optionsshaders.txt", "optionsof.txt", "optionsprofiles.txt",
+})
 MAX_RAW_FILE_SIZE = 90 * 1024 * 1024
 MAX_RELEASE_ASSET_SIZE = 2_000_000_000 - 1
 IGNORE_NAMES = {".gitkeep", ".ds_store", "thumbs.db"}
@@ -136,6 +139,39 @@ def collect_files(root: Path) -> tuple[list[dict], list[Path]]:
             else:
                 entry["delivery"] = "raw"
             entries.append(entry)
+    # Minecraft client options live at the root of the instance, not in config/.
+    # Include only explicitly allow-listed files; never scan arbitrary repository-root files.
+    for filename in sorted(ROOT_SETTINGS_FILES):
+        path = root / filename
+        if path.is_symlink() or not path.is_file():
+            continue
+        rel = filename
+        size = path.stat().st_size
+        if is_lfs_pointer(path):
+            raise SystemExit(
+                f"{rel} выглядит как Git LFS pointer. В Actions должен быть включён checkout lfs: true."
+            )
+        lfs_tracked = is_git_lfs_tracked(root, rel)
+        if size > 100 * 1024 * 1024 and not lfs_tracked:
+            raise SystemExit(
+                f"{rel} больше 100 MiB, но не отслеживается Git LFS. Выполни git lfs track."
+            )
+        if size > MAX_RELEASE_ASSET_SIZE:
+            too_large.append(f"{rel} ({size / 1024 / 1024:.1f} MiB)")
+            continue
+        digest = sha256(path)
+        entry = {"path": rel, "size": size, "sha256": digest}
+        if lfs_tracked or size > MAX_RAW_FILE_SIZE:
+            asset_name = f"{digest}.bin"
+            asset_path = release_assets_dir / asset_name
+            if asset_name not in release_assets:
+                shutil.copy2(path, asset_path)
+                release_assets[asset_name] = asset_path
+            entry.update({"delivery": "release_asset", "asset_name": asset_name})
+        else:
+            entry["delivery"] = "raw"
+        entries.append(entry)
+
     if too_large:
         raise SystemExit(
             "Эти файлы превышают лимит 2 GiB одного GitHub Release asset:\n  "
