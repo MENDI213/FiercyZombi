@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "9d5496a055fa36ec46f784699beae062906720ba",
+    "revision": "78fe799ff491982c2038260f98c94839828b781f",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-11-29T11:02:41Z",
+  "generated_at": "2026-11-29T12:11:32Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
