@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "c1a231fb669b4108dfc58194566440f360239ef4",
+    "revision": "daa89abd96e7acee8960131bcf284ed054054e00",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-11-30T15:15:26Z",
+  "generated_at": "2026-11-30T16:08:36Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1237,6 +1237,12 @@
       "path": "mods/FastWorkbench-1.21.1-9.1.3.jar",
       "size": 28635,
       "sha256": "abf593ba1584c761f198989008d334c95932afe0a7c6b16af4baa16b54fd1449",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/female_zombie_mod-1.21.1-1.6.jar",
+      "size": 52109151,
+      "sha256": "d25afcf0ace0a069043108e85c11c394e4d37ea166d3ebdd4bae05351e1bd4cd",
       "delivery": "raw"
     },
     {
