@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "7226141167c9f928f24f646cd0074b3ee33cee44",
+    "revision": "ab2a1683f6893ea75872a2a948b441983ed34481",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-12-01T14:27:34Z",
+  "generated_at": "2026-12-01T15:01:10Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1062,12 +1062,6 @@
       "path": "mods/[1.21.1] SecurityCraft v1.10.2.1.jar",
       "size": 5193371,
       "sha256": "75ac9e73c60caf58df7069f167dbacc00a640e1418207dff654f56a5fdb5f229",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/advancedweather-0.1.4.jar",
-      "size": 7116392,
-      "sha256": "f19c8dc663a4560a334cb8ef3112380b0dfb9e99d9aee39ed83af5a184cdf2e5",
       "delivery": "raw"
     },
     {
