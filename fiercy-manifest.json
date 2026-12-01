@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "e59bad3e75c44ecdd9fb1ce33884cf2b17800b20",
+    "revision": "7226141167c9f928f24f646cd0074b3ee33cee44",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-12-01T13:12:54Z",
+  "generated_at": "2026-12-01T14:27:34Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1065,6 +1065,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/advancedweather-0.1.4.jar",
+      "size": 7116392,
+      "sha256": "f19c8dc663a4560a334cb8ef3112380b0dfb9e99d9aee39ed83af5a184cdf2e5",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/ai-improvements-1.21-0.5.3.jar",
       "size": 28984,
       "sha256": "795618769ff1ac782750be9e8faaf3e3d212f1687c3baab98c1282a98a63a41e",
@@ -1092,6 +1098,12 @@
       "path": "mods/architectury-13.0.12-neoforge.jar",
       "size": 584731,
       "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/architectury-13.0.8-neoforge.jar",
+      "size": 584004,
+      "sha256": "5ec578f814e8cca87aeffa6e424032e78d9ea5ea6b603dd834c2dc13c31141ee",
       "delivery": "raw"
     },
     {
@@ -1146,6 +1158,12 @@
       "path": "mods/Chekushka v1.0 (1.21.1).jar",
       "size": 6090753,
       "sha256": "9c23e9af5202c5938d530bff7ed33070959e31549948cf63b597f2276cee50f2",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/chest_loot_randomizer-1.0.0.jar",
+      "size": 32149,
+      "sha256": "3a04c81e4f2102b731e3d45dcef5d03a4b8a3ae331e99c2835f5b8cab3b6ddb4",
       "delivery": "raw"
     },
     {
@@ -1215,6 +1233,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/dsrebirth-1.21.1-1.4.2.jar",
+      "size": 27131221,
+      "sha256": "bf5754e42076282a59ea7f596702b97367e1b1dd0b831a45aeac52d529406e71",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/dtrchneo-1.0.6-neoforge-1.21.1.jar",
       "size": 6421416,
       "sha256": "d128d50f4c0415dbf47979a0c19665af51e5041a5a7cfb220ea8ffff3cce2a2c",
@@ -1255,6 +1279,12 @@
       "path": "mods/FiercyMoney-1.21.1-1.9.5-NeoForge.jar",
       "size": 5292896,
       "sha256": "d6dd50cb6c62a9477c5621e1038c86f180ecb7e6abd423b17a3526fc33ab6208",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/Fog-neoforge-1.11.0-1.21.1.jar",
+      "size": 300280,
+      "sha256": "db39515a7f25dba37a5ca66c4d168e59d6129cb0ae35a017959a3bc61992cfd8",
       "delivery": "raw"
     },
     {
@@ -1396,6 +1426,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/mru-1.0.41+1.21.1-neoforge.jar",
+      "size": 151764,
+      "sha256": "245ebec0b410fb1a7456bb0cd970ea015fb7c243a0f45a4d79d655dc01bb6d89",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/MutantsZombies-1.3.1-NeoForge-mc1.21.jar",
       "size": 450248,
       "sha256": "e0631256277d4e7f595ed0d6bb1e46d3d6e7a1a830cc87c87d59d87f99fd5246",
@@ -1447,6 +1483,12 @@
       "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
       "size": 77326,
       "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/selas-0.1.3.jar",
+      "size": 303363,
+      "sha256": "f6f0bf2acafc1bd7c078d8fc94787168609a93096b6a69163f029d056bc214ec",
       "delivery": "raw"
     },
     {
@@ -1555,6 +1597,12 @@
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "size": 1427078,
       "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "size": 1118651,
+      "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f",
       "delivery": "raw"
     },
     {
