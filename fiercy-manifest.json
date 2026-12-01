@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "d620f010ffe384dc8ee6b4318abe9dec821ac11c",
+    "revision": "e59bad3e75c44ecdd9fb1ce33884cf2b17800b20",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-11-30T16:10:05Z",
+  "generated_at": "2026-12-01T13:12:54Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1232,6 +1232,12 @@
       "sha256": "f6f8040cf1a177cc771c2d5f32677323b4bb87b41db210877de0192489ed8af1",
       "delivery": "release_asset",
       "asset_name": "f6f8040cf1a177cc771c2d5f32677323b4bb87b41db210877de0192489ed8af1.bin"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "size": 3160490,
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "delivery": "raw"
     },
     {
       "path": "mods/FastWorkbench-1.21.1-9.1.3.jar",
