@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "ab2a1683f6893ea75872a2a948b441983ed34481",
+    "revision": "2cc04dce57b8ab99f9494b4cb644eb4578837651",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-12-01T15:01:10Z",
+  "generated_at": "2026-12-01T16:45:04Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1270,12 +1270,6 @@
       "delivery": "raw"
     },
     {
-      "path": "mods/FiercyMoney-1.21.1-1.9.5-NeoForge.jar",
-      "size": 5292896,
-      "sha256": "d6dd50cb6c62a9477c5621e1038c86f180ecb7e6abd423b17a3526fc33ab6208",
-      "delivery": "raw"
-    },
-    {
       "path": "mods/Fog-neoforge-1.11.0-1.21.1.jar",
       "size": 300280,
       "sha256": "db39515a7f25dba37a5ca66c4d168e59d6129cb0ae35a017959a3bc61992cfd8",
@@ -1285,6 +1279,12 @@
       "path": "mods/ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar",
       "size": 551478,
       "sha256": "2be822ae8f0eda2cb32cb98b1bd63ea7af3a70fdb12dbc28decd9468ea373870",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
+      "size": 387334,
+      "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5",
       "delivery": "raw"
     },
     {
@@ -1462,9 +1462,21 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "size": 7133477,
+      "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/Resourcify%20(1.21.1-neoforge)-1.8.7.jar",
       "size": 2946897,
       "sha256": "e36e59e9d4d389809d2ac2701104d64140fdcb7aedf09189b94b9596b8669894",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/russianmoneymod-1.0.0.jar",
+      "size": 6186926,
+      "sha256": "40bd63b65578bff0837979b110d122f3fc345b8c571e6c7098d41aef5347f387",
       "delivery": "raw"
     },
     {
@@ -1537,12 +1549,6 @@
       "path": "mods/tacz_bandits-1.3.jar",
       "size": 335116,
       "sha256": "3fd1f163c5a054328cafd5068e17bccf6e1bad48d33af70053d0856cfb63058a",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/tacz_turrets-neoforge-4.4.1-1.21.1.jar",
-      "size": 1685204,
-      "sha256": "ae9e417d50be46375c137b9aad7e3402356a79fa2b496c9828d685ec93743f54",
       "delivery": "raw"
     },
     {
