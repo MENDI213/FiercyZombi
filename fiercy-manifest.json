@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "2cc04dce57b8ab99f9494b4cb644eb4578837651",
+    "revision": "41bad0afaa8660799710769285534058b64016aa",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-12-01T16:45:04Z",
+  "generated_at": "2026-12-03T14:41:11Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -78,6 +78,12 @@
       "path": "config/badoptimizations.txt",
       "size": 3458,
       "sha256": "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9",
+      "delivery": "raw"
+    },
+    {
+      "path": "config/betterf3.toml",
+      "size": 2163,
+      "sha256": "a41abe966ca0246cb1fb6b3a2f49ca08ff1280e63ad3b9862281dd773e61c633",
       "delivery": "raw"
     },
     {
@@ -1270,6 +1276,24 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/fiercyhud-1.0.0.jar",
+      "size": 16905,
+      "sha256": "6a0f0731df1d9f11b16f5af9b65ea77f2e782dd6388bd914c7ad20c909ae6d66",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/fiercyprotection-1.0.0.jar",
+      "size": 28256,
+      "sha256": "67d685dd2307276a958c68dd987fc102e4fe8872be7ee4b6f66b3bd3cbc6bb14",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/fiercystats-1.0.0.jar",
+      "size": 312282,
+      "sha256": "c0de02f8bc8380921d7c414fcf50a6e86b8eafaa632544ecdecc223bb6137728",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/Fog-neoforge-1.11.0-1.21.1.jar",
       "size": 300280,
       "sha256": "db39515a7f25dba37a5ca66c4d168e59d6129cb0ae35a017959a3bc61992cfd8",
@@ -1336,6 +1360,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "size": 1295466,
+      "sha256": "05f1b8660f74f543fba61d4ce7cf8632d4c69a95b7c15b1a6fd442be2e397ca6",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "size": 2540723,
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
@@ -1363,6 +1393,12 @@
       "path": "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
       "size": 81808,
       "sha256": "8ba2bc2cb894e48d8e7520d41c72ef7f429659c3ee58b029f4899c760b958493",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/libIPN-neoforge-1.21.1-6.6.3.jar",
+      "size": 626146,
+      "sha256": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b",
       "delivery": "raw"
     },
     {
@@ -1405,12 +1441,6 @@
       "path": "mods/ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar",
       "size": 25228113,
       "sha256": "258623778012daad6fdd8793add3324b970df62a07c477697c43fe85deef1db6",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/mongolsinvasion-1.1.0-neoforge-1.21.1.jar",
-      "size": 315195,
-      "sha256": "be7404223c2349d8500068ad68d204484585d839e62f52a937f774dc03e9d4af",
       "delivery": "raw"
     },
     {
@@ -1504,12 +1534,6 @@
       "delivery": "raw"
     },
     {
-      "path": "mods/simply_traps-1.9-neoforge-1.21.1.jar",
-      "size": 151538,
-      "sha256": "b353837acd66961d18ea4e1fcf456207486e48c91954d36080eb6494451765b9",
-      "delivery": "raw"
-    },
-    {
       "path": "mods/smoothchunk-1.21-4.4.jar",
       "size": 15747,
       "sha256": "b12cb6c8de15e65f749ec6421786fe62e2125b9b55b3c1f707d0400493c0fbad",
@@ -1561,12 +1585,6 @@
       "path": "mods/taczso-neoforge-1.21.1-1.4.3.jar",
       "size": 249455,
       "sha256": "2a306e7dbda752411224fbc4bdff8f3afa8a4c38ceae99cd3b3a5f962e62b67b",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/trashslot-neoforge-1.21.1-21.1.11.jar",
-      "size": 77535,
-      "sha256": "3289b5c84a79e63d83d4ce05d8e3e15b622b2e286e0770b86f00807974a77695",
       "delivery": "raw"
     },
     {
@@ -1627,12 +1645,6 @@
       "path": "mods/ZombiesBreakBuild-neoforge-1.21.1-1.7.0.jar",
       "size": 355278,
       "sha256": "fbb2a169e88b9218d7ecc576d40a8a9ee5a6cc7050e6a4ecb9f3e8494a4b0f43",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/zrikons_military_armor-1.0.3-neoforge-1.21.1.jar",
-      "size": 5030869,
-      "sha256": "534738febcc5f6ecf0ef3a25331656bfa40bb6b6867104cf25bae2719b04a6f9",
       "delivery": "raw"
     },
     {
