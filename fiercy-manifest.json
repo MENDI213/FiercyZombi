@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "06170910dc7df20fb9c2dd84ec3ab3d550275c5c",
+    "revision": "713f053d8033c1082576cbdf1a5494bf9ed7e251",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-12-03T15:01:48Z",
+  "generated_at": "2026-12-03T20:05:14Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1095,6 +1095,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/arc-9.0.0-neoforge.jar",
+      "size": 447382,
+      "sha256": "bd165916f75a9c7c5d8ccd9aaf8ca4a151eaffa68280a562da7084428343cd50",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/architectury-13.0.12-neoforge.jar",
       "size": 584731,
       "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
@@ -1378,6 +1384,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/itemrestrictions-9.0.0-neoforge.jar",
+      "size": 76498,
+      "sha256": "666e4b74b21000f9ab77939dc6214edf3ec3c7b95feacfee7a98ac1720587f48",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "size": 726853,
       "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
@@ -1600,6 +1612,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+      "size": 27154121,
+      "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/vb_neoforge_1.21.1_1.0.1_1.2.jar",
       "size": 115685,
       "sha256": "b2507b90c9033f19c66b9d91553b3741de46df069f4366804bd278500205863e",
@@ -1627,6 +1645,12 @@
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "size": 1427078,
       "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/yamlconfig-9.0.0-neoforge.jar",
+      "size": 574977,
+      "sha256": "752fe7e5e62e4005afbbf00d8bce0df4653637cc07ccee96f5e38fff80aeaf69",
       "delivery": "raw"
     },
     {
