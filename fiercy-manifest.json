@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "3ea23c026b195154d31fe94eb7235ca8616a7af2",
+    "revision": "86d7c4c4ea3cd9d52ba83fe432fdcef507c124c2",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-12-04T15:08:11Z",
+  "generated_at": "2026-12-04T15:52:50Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1095,12 +1095,6 @@
       "delivery": "raw"
     },
     {
-      "path": "mods/arc-9.0.0-neoforge.jar",
-      "size": 447382,
-      "sha256": "bd165916f75a9c7c5d8ccd9aaf8ca4a151eaffa68280a562da7084428343cd50",
-      "delivery": "raw"
-    },
-    {
       "path": "mods/architectury-13.0.12-neoforge.jar",
       "size": 584731,
       "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
@@ -1140,6 +1134,12 @@
       "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
       "size": 786010,
       "sha256": "eaae887582a67a02f55a970ec2d7353f1886a99924ed6144aa4d898266606c34",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/better-advanced-tooltips-2101.1.0-build.5.jar",
+      "size": 37653,
+      "sha256": "0f76d46f2f18eb67e67c7974170d7b27deb66473396461c8dc50d6949de1449b",
       "delivery": "raw"
     },
     {
@@ -1384,12 +1384,6 @@
       "delivery": "raw"
     },
     {
-      "path": "mods/itemrestrictions-9.0.0-neoforge.jar",
-      "size": 76498,
-      "sha256": "666e4b74b21000f9ab77939dc6214edf3ec3c7b95feacfee7a98ac1720587f48",
-      "delivery": "raw"
-    },
-    {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "size": 726853,
       "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
@@ -1405,6 +1399,12 @@
       "path": "mods/kotlinforforge-5.13.0-all.jar",
       "size": 7364729,
       "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/kubejs-neoforge-2101.7.2-build.381.jar",
+      "size": 2295092,
+      "sha256": "07d8cb7ac1f7ef81f17ae00bfd84c92c18ac0398e83e64a27d91717969316bc0",
       "delivery": "raw"
     },
     {
@@ -1528,6 +1528,12 @@
       "delivery": "raw"
     },
     {
+      "path": "mods/rhino-2101.2.8-build.91.jar",
+      "size": 980936,
+      "sha256": "1d53d962aa4dac54bcbb4f998c1845980cf194318f1d6b1580ea6ac15cce5ef3",
+      "delivery": "raw"
+    },
+    {
       "path": "mods/russianmoneymod-1.0.0.jar",
       "size": 6186926,
       "sha256": "40bd63b65578bff0837979b110d122f3fc345b8c571e6c7098d41aef5347f387",
@@ -1618,12 +1624,6 @@
       "delivery": "raw"
     },
     {
-      "path": "mods/uilib-9.0.0-neoforge.jar",
-      "size": 249736,
-      "sha256": "c21c19bcb1822ff934c74b86039c3d864c84e7c389dd91ac31aa0171843ad18f",
-      "delivery": "raw"
-    },
-    {
       "path": "mods/vb_neoforge_1.21.1_1.0.1_1.2.jar",
       "size": 115685,
       "sha256": "b2507b90c9033f19c66b9d91553b3741de46df069f4366804bd278500205863e",
@@ -1651,12 +1651,6 @@
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "size": 1427078,
       "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
-      "delivery": "raw"
-    },
-    {
-      "path": "mods/yamlconfig-9.0.0-neoforge.jar",
-      "size": 574977,
-      "sha256": "752fe7e5e62e4005afbbf00d8bce0df4653637cc07ccee96f5e38fff80aeaf69",
       "delivery": "raw"
     },
     {
