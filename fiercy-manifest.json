@@ -15,10 +15,10 @@
     "owner": "MENDI213",
     "repo": "FiercyZombi",
     "branch": "main",
-    "revision": "713f053d8033c1082576cbdf1a5494bf9ed7e251",
+    "revision": "3ea23c026b195154d31fe94eb7235ca8616a7af2",
     "release_tag": "fiercyzombi-assets"
   },
-  "generated_at": "2026-12-03T20:05:14Z",
+  "generated_at": "2026-12-04T15:08:11Z",
   "files": [
     {
       "path": "config/alltheleaks.json",
@@ -1615,6 +1615,12 @@
       "path": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
       "size": 27154121,
       "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
+      "delivery": "raw"
+    },
+    {
+      "path": "mods/uilib-9.0.0-neoforge.jar",
+      "size": 249736,
+      "sha256": "c21c19bcb1822ff934c74b86039c3d864c84e7c389dd91ac31aa0171843ad18f",
       "delivery": "raw"
     },
     {
